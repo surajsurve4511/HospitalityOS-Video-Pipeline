@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:08,250
+HOSPITALITY OS : Next-Gen Operational Intelligence
+
+2
+00:00:08,750 --> 00:00:16,750
+ONE UNIFIED PLATFORM : MessMaster • DineMaster • StayServe
+
+3
+00:00:17,250 --> 00:00:23,250
+REAL-TIME CLOUD SYNC : Zero Friction Across Multi-Unit Operations
+
+4
+00:00:23,750 --> 00:00:31,750
+MESSMASTER : Accurate Daily Meal Sessions & Automated Student Dues
+
+5
+00:00:32,250 --> 00:00:38,250
+SMART CAFETERIA REDEMPTION : Instant Barcode/QR Verification & Zero Waste
+
+6
+00:00:38,750 --> 00:00:45,250
+BUILT FOR SCALE : Trusted by Operators & Residents Across Hostels & PGs
+
+7
+00:00:45,750 --> 00:00:52,250
+DINEMASTER RESTAURANT POS : Accelerated Kitchen Tickets & Table Turns
+
+8
+00:00:52,750 --> 00:00:58,750
+STAYSERVE HOTEL FRONT DESK : Seamless Guest Check-In & Folio Billing
+
+9
+00:00:59,250 --> 00:01:06,917
+HOSPITALITY OS : Book Early Access & Pilot Demo at survecompany@gmail.com

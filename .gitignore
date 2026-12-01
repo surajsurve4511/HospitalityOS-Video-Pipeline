@@ -1,0 +1,18 @@
+# Large Media, Audio & Render Outputs
+audio/
+Hospitality OS/
+HospitalityOS_Project/
+*.mp4
+*.wav
+*.mp3
+*.sqlite*
+
+# Kdenlive MCP Runtime State
+.kdenlive-mcp/
+.kdenlive-state/
+
+# Node & OS
+node_modules/
+.env
+.env.*
+.vscode/

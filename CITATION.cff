@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use HospitalityOS-Video-Pipeline in your media automation or MCP workflows, please cite it using the metadata below."
+title: "HospitalityOS-Video-Pipeline: Programmatic Video Editing & 1080p Rendering via Kdenlive MCP"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/HospitalityOS-Video-Pipeline"
+url: "https://github.com/surajsurve4511/HospitalityOS-Video-Pipeline"
+license: "AGPL-3.0-or-later"
+keywords:
+  - kdenlive-mcp
+  - programmatic-video-editing
+  - model-context-protocol
+  - video-automation
+  - nodejs
+  - subtitles-srt-vtt
